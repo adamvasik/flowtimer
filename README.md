@@ -55,7 +55,7 @@ Backed by a timestamp-based monotonic clock engine and local atomic persistence,
 
 ### Option 1: Download Pre-built Windows Release
 
-1. Go to the **Releases** page on GitHub.
+1. Go to the **[Releases](https://github.com/adamvasik/flowtimer/releases)** page on GitHub.
 2. Download either:
    - **`FlowTimer_1.0.0_x64-setup.exe`** — Standard Windows installer (recommended).
    - **`FlowTimer-1.0.0-portable.exe`** — Standalone portable executable.
@@ -76,7 +76,7 @@ Backed by a timestamp-based monotonic clock engine and local atomic persistence,
 
 ```bash
 # 1. Clone the repository
-git clone <your-repository-url>
+git clone https://github.com/adamvasik/flowtimer.git
 cd FlowTimer
 
 # 2. Install frontend dependencies
