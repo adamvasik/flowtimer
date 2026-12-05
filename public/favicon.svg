@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="favicon-border" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="favicon-arc-outer" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="favicon-arc-inner" x1="46" y1="18" x2="18" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="favicon-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded dark squircle base with subtle gradient border -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#090d16" stroke="url(#favicon-border)" stroke-width="2"/>
+
+  <!-- Ambient center glow -->
+  <circle cx="32" cy="32" r="21" fill="url(#favicon-glow)"/>
+
+  <!-- Concentric track rings -->
+  <circle cx="32" cy="32" r="22" stroke="#1e293b" stroke-width="3"/>
+  <circle cx="32" cy="32" r="15" stroke="#1e293b" stroke-width="2.6"/>
+
+  <!-- Outer parallel timer arc (~250 deg) -->
+  <path d="M 32 10 A 22 22 0 1 1 11.33 39.52" stroke="url(#favicon-arc-outer)" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- Inner concurrent timer arc (~195 deg) -->
+  <path d="M 42.61 21.39 A 15 15 0 1 1 17.51 28.12" stroke="url(#favicon-arc-inner)" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- Precision clock hands -->
+  <path d="M32 20V32L40 36.5" stroke="#f1f5f9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Leading tip indicator dot -->
+  <circle cx="11.33" cy="39.52" r="2.5" fill="#06b6d4"/>
+
+  <!-- Glowing center pivot node -->
+  <circle cx="32" cy="32" r="4.2" fill="#06b6d4" fill-opacity="0.32"/>
+  <circle cx="32" cy="32" r="2.2" fill="#ffffff"/>
+</svg>

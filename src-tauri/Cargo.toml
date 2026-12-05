@@ -1,0 +1,25 @@
+[package]
+name = "flow-timer"
+version = "1.0.0"
+description = "FlowTimer - Concurrent Timers and Parallel Routine Manager"
+authors = ["adamvasik"]
+license = "MIT"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2.0.0", features = [] }
+
+[dependencies]
+tauri = { version = "2.0.0", features = [] }
+tauri-plugin-notification = "2.0.0"
+tauri-plugin-dialog = "2.0.0"
+tauri-plugin-shell = "2.0.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1.8", features = ["v4", "serde"] }
+thiserror = "1.0"
+tokio = { version = "1.38", features = ["full"] }
+
+[dev-dependencies]
+tempfile = "3.10"

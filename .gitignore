@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Frontend build output
+dist/
+dist-ssr/
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+
+# Local release output directory
+release/
+
+# Local environment & editor files
+*.local
+.env
+.env.*
+*.log
+npm-debug.log*
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# OS metadata files
+.DS_Store
+Thumbs.db
+desktop.ini
